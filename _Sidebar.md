@@ -1,5 +1,9 @@
 ### [Home](https://github.com/keishispl/farmers-delight-expansion/wiki/)
 
+### Gameplay Guides
+
+- [Getting Started](https://github.com/keishispl/farmers-delight-expansion/wiki/Getting-Started)
+
 ### Blocks
 
 - [Cakes](https://github.com/keishispl/farmers-delight-expansion/wiki/Cakes)
